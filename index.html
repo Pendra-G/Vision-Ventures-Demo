@@ -18,10 +18,10 @@
 <script>if("IntersectionObserver" in window&&!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.dataset.motion="on";</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Vision Ventures Enterprise",
-"description":"Retailer of premium kitchen and bathroom tapware, water filters and heavy-vehicle parts.",
+"description":"Retailer of premium kitchen and bathroom tapware and water filters.",
 "telephone":"+679 242 1920","email":"visionventures25@gmail.com",
 "address":{"@type":"PostalAddress","addressLocality":"Suva","addressCountry":"FJ"},
-"areaServed":"Fiji","priceRange":"FJ$130–$950",
+"areaServed":"Fiji","priceRange":"FJ$130–$190",
 "sameAs":["https://www.facebook.com/profile.php?id=61574337376245","https://www.instagram.com/_vision.ventures/"]}
 </script>
 </head>
@@ -44,33 +44,40 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 
 <a class="skip" href="#main">Skip to content</a>
 
-<!-- Shared gradients for every drawn fixture on the page -->
+<!-- Shared logo gradient -->
 <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
   <defs>
+    <!-- Matte scatters light: broad soft falloff, no hot specular. Lit from the right. -->
     <linearGradient id="mMatte" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#2E323A"/><stop offset="16%" stop-color="#4A5058"/>
-      <stop offset="42%" stop-color="#1A1D22"/><stop offset="72%" stop-color="#101317"/>
-      <stop offset="89%" stop-color="#6B5A34"/><stop offset="100%" stop-color="#33302A"/>
+      <stop offset="0%" stop-color="#232629"/><stop offset="28%" stop-color="#33373D"/>
+      <stop offset="58%" stop-color="#191B1F"/><stop offset="80%" stop-color="#14161A"/>
+      <stop offset="92%" stop-color="#4A4132"/><stop offset="100%" stop-color="#2A2823"/>
     </linearGradient>
+    <!-- Chrome splits at the horizon: tight specular, hard dark reflected band. Lit from the LEFT (alt room). -->
+    <linearGradient id="mChromeCool" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E9F1FA"/><stop offset="9%" stop-color="#A9B7C8"/>
+      <stop offset="20%" stop-color="#4E5865"/><stop offset="34%" stop-color="#2C333C"/>
+      <stop offset="50%" stop-color="#6E7A8B"/><stop offset="64%" stop-color="#98A6B6"/>
+      <stop offset="78%" stop-color="#454E59"/><stop offset="90%" stop-color="#C3D4EC"/>
+      <stop offset="100%" stop-color="#7C8899"/>
+    </linearGradient>
+    <!-- Gunmetal: between the two. Lit from the right, warm bounce. -->
     <linearGradient id="mGun" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#6B7683"/><stop offset="16%" stop-color="#AAB6C4"/>
-      <stop offset="44%" stop-color="#3F4853"/><stop offset="72%" stop-color="#2B323B"/>
-      <stop offset="89%" stop-color="#A98B4D"/><stop offset="100%" stop-color="#5E5340"/>
+      <stop offset="0%" stop-color="#59636F"/><stop offset="15%" stop-color="#98A4B2"/>
+      <stop offset="32%" stop-color="#38414B"/><stop offset="54%" stop-color="#252B33"/>
+      <stop offset="72%" stop-color="#4B5563"/><stop offset="88%" stop-color="#B99A5A"/>
+      <stop offset="100%" stop-color="#5E5340"/>
     </linearGradient>
-    <linearGradient id="mChrome" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#B9C4D2"/><stop offset="14%" stop-color="#F4F8FC"/>
-      <stop offset="42%" stop-color="#6E7A8B"/><stop offset="70%" stop-color="#47525F"/>
-      <stop offset="88%" stop-color="#D8C494"/><stop offset="100%" stop-color="#93A0AF"/>
+    <linearGradient id="mGunCoolL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B6C4D4"/><stop offset="16%" stop-color="#6B7684"/>
+      <stop offset="34%" stop-color="#303840"/><stop offset="56%" stop-color="#232A32"/>
+      <stop offset="74%" stop-color="#414A57"/><stop offset="90%" stop-color="#8FA2BC"/>
+      <stop offset="100%" stop-color="#5A6472"/>
     </linearGradient>
-    <linearGradient id="mGold" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#C89B45"/><stop offset="15%" stop-color="#F2DDA9"/>
-      <stop offset="45%" stop-color="#B8862B"/><stop offset="72%" stop-color="#8E6417"/>
-      <stop offset="90%" stop-color="#E8CE93"/><stop offset="100%" stop-color="#A87C22"/>
-    </linearGradient>
-    <linearGradient id="mRubber" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#31363D"/><stop offset="18%" stop-color="#454C55"/>
-      <stop offset="46%" stop-color="#171A1F"/><stop offset="74%" stop-color="#0F1216"/>
-      <stop offset="90%" stop-color="#5C4E30"/><stop offset="100%" stop-color="#2B2823"/>
+    <linearGradient id="mRubberCoolL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3C434C"/><stop offset="24%" stop-color="#2A2F35"/>
+      <stop offset="56%" stop-color="#171A1F"/><stop offset="80%" stop-color="#0F1216"/>
+      <stop offset="92%" stop-color="#4A5566"/><stop offset="100%" stop-color="#262B33"/>
     </linearGradient>
     <linearGradient id="logoGold" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#E8CE93"/><stop offset="45%" stop-color="#C9973A"/>
@@ -116,107 +123,115 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 
 <main id="main">
 
-  <!-- ── First viewport: the kitchen, already lit ────────────────────── -->
-  <section class="hero room" data-lit="true" id="kitchen">
+  <!-- ── First viewport: real tapware in a premium product-light setup ── -->
+  <section class="hero room product-hero" data-lit="true" id="kitchen">
     <div class="room__light" aria-hidden="true"></div>
     <div class="room__counter" aria-hidden="true"></div>
     <div class="shell hero__grid">
-      <div>
-        <h1 class="hero__title">Premium tapware, landed in <em>Suva</em>.</h1>
-        <p class="hero__lead">Matte black, gunmetal and sensor fixtures for Fijian homes, hotels and cafés. We name the finish, list the fittings and print the price, and the phone number answers.</p>
+      <div class="hero__copy">
+        <h1 class="hero__title">Beautiful taps <em>for real rooms</em>.</h1>
+        <p class="hero__lead">Matte black, chrome and touchless sensor mixers selected for kitchens, bathrooms and cafés. Every option is presented with the right fitting, clear pricing and a fast WhatsApp reply.</p>
         <div class="hero__actions">
           <a class="btn btn--gold" href="https://wa.me/6792421920?text=Hi%20Vision%20Ventures%20%E2%80%94%20I%27d%20like%20to%20ask%20about%20your%20tapware." target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0 0 20.464 3.488"/></svg>
             Message us on WhatsApp
           </a>
-          <a class="btn btn--ghost" href="#bathroom">See the range</a>
+          <a class="btn btn--ghost" href="#featured">See the range</a>
         </div>
         <ul class="hero__facts">
-          <li class="hero__fact">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-            Fixtures from FJ$130
-          </li>
-          <li class="hero__fact">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></svg>
-            1 year warranty (mixer tap)
-          </li>
-          <li class="hero__fact">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-            Complete fittings included
-          </li>
+          <li class="hero__fact">Fixtures from FJ$130</li>
+          <li class="hero__fact">1 year warranty</li>
+          <li class="hero__fact">Complete fittings included</li>
         </ul>
       </div>
 
-      <figure class="fixture">
-        <svg viewBox="70 150 235 395" role="img" aria-label="Premium matte black pull-down kitchen faucet">
-          <ellipse cx="150" cy="530" rx="72" ry="7" fill="#000" opacity=".45"/>
-          <path d="M150 522V270c0-62 26-94 68-94 38 0 50 28 50 68v48"
-                fill="none" stroke="url(#mMatte)" stroke-width="30" stroke-linecap="round"/>
-          <rect x="246" y="278" width="44" height="94" rx="20" fill="url(#mMatte)"/>
-          <rect x="240" y="296" width="9" height="22" rx="4" fill="#0C0E11"/>
-          <ellipse cx="268" cy="368" rx="18" ry="5" fill="#0A0C0F"/>
-          <path d="M136 288 96 262" fill="none" stroke="url(#mMatte)" stroke-width="15" stroke-linecap="round"/>
-          <circle cx="94" cy="261" r="10" fill="url(#mMatte)"/>
-          <rect x="112" y="508" width="76" height="16" rx="4" fill="url(#mMatte)"/>
-          <ellipse cx="150" cy="509" rx="38" ry="6" fill="#43484F" opacity=".55"/>
-          <path d="M150 300v206" stroke="#7B838E" stroke-width="1.5" opacity=".28"/>
-        </svg>
-        <span class="fixture__pool" aria-hidden="true"></span>
-        <span class="fixture__base" aria-hidden="true"></span>
-      </figure>
-    </div>
-
-    <div class="shell" style="margin-top:clamp(2rem,5vw,3.5rem)">
-      <div class="plate rise" style="margin-left:auto">
-        <p class="room__name" style="margin-bottom:1.1rem">The Kitchen</p>
-        <h2 class="room__title" style="font-size:var(--fs-h3);margin-bottom:1.25rem">Premium Matte Black Kitchen Faucet</h2>
-        <div class="plate__row"><span class="plate__key">Finish</span><span class="plate__val">Matte black, fingerprint-resistant</span></div>
-        <div class="plate__row"><span class="plate__key">Spray</span><span class="plate__val">Pull-down head</span></div>
-        <div class="plate__row"><span class="plate__key">Seals</span><span class="plate__val">Leak-resistant</span></div>
-        <div class="plate__row"><span class="plate__key">Install</span><span class="plate__val">DIY-friendly</span></div>
-        <div class="plate__row"><span class="plate__key">Price</span><span class="plate__price">FJ$150 <small>incl.</small></span></div>
-        <div class="plate__cta">
-          <a class="btn btn--gold btn--sm" href="https://wa.me/6792421920?text=Hi%20Vision%20Ventures%20%E2%80%94%20I%27m%20interested%20in%20the%20Premium%20Matte%20Black%20Kitchen%20Faucet%20(FJ%24150).%20Is%20it%20in%20stock%3F" target="_blank" rel="noopener">Ask about this faucet</a>
+      <div class="hero__aside">
+        <div class="hero__visual">
+          <div class="visual-card visual-card--large">
+            <img src="assets/img/matte-black-pull-down.png" alt="Vision Ventures matte black pull-down kitchen faucet" />
+            <div class="visual-card__tag">Matte black</div>
+            <div class="visual-card__meta"><span>Pull-down</span><strong>FJ$150</strong></div>
+          </div>
+          <div class="visual-stack">
+            <div class="visual-card visual-card--small">
+              <img src="assets/img/chrome-arc-sensor.png" alt="Chrome arc sensor tap" />
+              <div class="visual-card__meta"><span>Chrome</span><strong>FJ$185</strong></div>
+            </div>
+            <div class="visual-card visual-card--small visual-card--dark">
+              <img src="assets/img/sensor-square-spout.png" alt="Stainless steel square-spout sensor tap" />
+              <div class="visual-card__meta"><span>Sensor</span><strong>FJ$190</strong></div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ── The Bathroom ────────────────────────────────────────────────── -->
+  <section class="section section--showcase" id="featured">
+    <div class="shell">
+      <div class="section__head rise">
+        <h2 class="section__title">Choose the finish your room already wants.</h2>
+      </div>
+      <div class="product-grid">
+        <article class="product-card rise">
+          <img src="assets/img/matte-black-pull-down.png" alt="Matte black kitchen mixer tap" />
+          <div class="product-card__body">
+            <div class="product-card__topline">
+              <span>Kitchen</span>
+              <strong>FJ$150</strong>
+            </div>
+            <h3>Matte Black Pull-Down</h3>
+            <p>Fingerprint-resistant finish with the height and curve of a premium kitchen install.</p>
+          </div>
+        </article>
+        <article class="product-card rise">
+          <img src="assets/img/chrome-basin-sensor.png" alt="Chrome sensor basin tap" />
+          <div class="product-card__body">
+            <div class="product-card__topline">
+              <span>Bathroom</span>
+              <strong>FJ$185</strong>
+            </div>
+            <h3>Chrome Basin Sensor</h3>
+            <p>Touchless basin tap designed for guest rooms, office washrooms and hygienic spaces.</p>
+          </div>
+        </article>
+        <article class="product-card rise">
+          <img src="assets/img/chrome-kitchen-mixer.png" alt="Stainless steel kitchen mixer tap" />
+          <div class="product-card__body">
+            <div class="product-card__topline">
+              <span>Commercial</span>
+              <strong>FJ$135</strong>
+            </div>
+            <h3>Stainless Kitchen Mixer</h3>
+            <p>Single-lever control with a robust body intended for busy cafés and service kitchens.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Sensor tap benefits ─────────────────────────────────────────── -->
   <section class="room room--alt room--cool" id="bathroom">
     <div class="room__light" aria-hidden="true"></div>
     <div class="room__counter" aria-hidden="true"></div>
     <div class="shell room__grid">
       <div class="rise">
-        <p class="room__name">The Bathroom</p>
-        <h2 class="room__title">Nobody touches the tap. That's the point.</h2>
-        <p class="room__lead">Touchless sensor mixers for the basins that see the most hands: a guest bathroom, an office washroom, a clinic. Hands under, water on, nothing to wipe down afterwards.</p>
-        <div class="plate">
-          <div class="plate__row"><span class="plate__key">Operation</span><span class="plate__val">Infrared sensor, touchless</span></div>
-          <div class="plate__row"><span class="plate__key">Best for</span><span class="plate__val">Guest bathrooms, offices, washrooms</span></div>
-          <div class="plate__row"><span class="plate__key">Price</span><span class="plate__price">FJ$185–190</span></div>
-          <p class="plate__note">Sensor models differ in power supply and spout height. Message us and we'll confirm which one is on the shelf this week.</p>
-          <div class="plate__cta">
-            <a class="btn btn--ghost btn--sm" href="https://wa.me/6792421920?text=Hi%20Vision%20Ventures%20%E2%80%94%20I%27m%20interested%20in%20a%20sensor%20tap%20(FJ%24185%E2%80%93190).%20Which%20models%20do%20you%20have%3F" target="_blank" rel="noopener">Ask which sensor taps are in</a>
-          </div>
+        <h2 class="room__title">Made for cleaner, easier everyday use.</h2>
+        <p class="room__lead">Sensor taps turn a simple bathroom fixture into a more hygienic, low-contact part of the room. They are a practical fit for homes, offices, cafés and commercial washrooms.</p>
+        <div class="benefit-grid">
+          <div class="benefit"><h3>Touch-free</h3><p>Infrared sensor operation keeps hands off the fixture.</p></div>
+          <div class="benefit"><h3>Water-conscious</h3><p>Controlled sensor flow supports efficient daily use.</p></div>
+          <div class="benefit"><h3>Built for busy rooms</h3><p>Choose a height and style that suits your basin and traffic level.</p></div>
         </div>
+        <p class="benefit-price">Sensor taps from <strong>FJ$185</strong></p>
+        <a class="btn btn--ghost btn--sm" href="https://wa.me/6792421920?text=Hi%20Vision%20Ventures%20%E2%80%94%20I%27m%20interested%20in%20a%20sensor%20tap%20(FJ%24185%E2%80%93190).%20Which%20models%20do%20you%20have%3F" target="_blank" rel="noopener">Ask which sensor taps are in</a>
       </div>
 
-      <figure class="fixture">
-        <svg viewBox="70 220 235 325" role="img" aria-label="Touchless infrared sensor basin tap">
-          <ellipse cx="150" cy="530" rx="66" ry="7" fill="#000" opacity=".45"/>
-          <path d="M150 522V300c0-16 8-24 24-24h64"
-                fill="none" stroke="url(#mChrome)" stroke-width="26" stroke-linejoin="round" stroke-linecap="round"/>
-          <rect x="226" y="262" width="26" height="34" rx="5" fill="url(#mChrome)"/>
-          <ellipse cx="239" cy="296" rx="11" ry="4" fill="#2A323C"/>
-          <ellipse cx="150" cy="336" rx="9" ry="12" fill="#0E141C"/>
-          <ellipse cx="147" cy="332" rx="3" ry="4" fill="#8FB4E0" opacity=".65"/>
-          <rect x="116" y="506" width="68" height="18" rx="4" fill="url(#mChrome)"/>
-          <ellipse cx="150" cy="507" rx="34" ry="6" fill="#C3CDDA" opacity=".5"/>
-          <path d="M150 350v152" stroke="#EEF4FB" stroke-width="1.5" opacity=".3"/>
-        </svg>
+      <figure class="fixture fixture--image">
+        <img src="assets/img/chrome-arc-sensor.png" alt="Chrome touchless infrared sensor basin tap">
         <span class="fixture__pool" aria-hidden="true"></span>
         <span class="fixture__base" aria-hidden="true"></span>
+        <figcaption class="fixture__room">The Bathroom</figcaption>
       </figure>
     </div>
   </section>
@@ -227,7 +242,6 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
     <div class="room__counter" aria-hidden="true"></div>
     <div class="shell room__grid">
       <div class="rise">
-        <p class="room__name">The Café</p>
         <h2 class="room__title">Stainless steel, one year, every fitting in the box.</h2>
         <p class="room__lead">The gunmetal pull-out mixer is the workhorse of the range. High-grade stainless steel, a single lever precise enough to hold a temperature, and a flow efficient enough to show up on a café's water bill. It goes into homes, apartments, offices, hotels, cafés and restaurants without any change of parts.</p>
         <div class="plate">
@@ -236,106 +250,30 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
           <div class="plate__row"><span class="plate__key">Water</span><span class="plate__val">Efficient flow</span></div>
           <div class="plate__row"><span class="plate__key">Warranty</span><span class="plate__val">1 year</span></div>
           <div class="plate__row"><span class="plate__key">Included</span><span class="plate__val">Complete fittings</span></div>
-          <div class="plate__row"><span class="plate__key">Price</span><span class="plate__price">FJ$135 <small>incl.</small></span></div>
+          <div class="plate__row"><span class="plate__key">Price</span><span class="plate__price">FJ$135</span></div>
           <div class="plate__cta">
             <a class="btn btn--gold btn--sm" href="https://wa.me/6792421920?text=Hi%20Vision%20Ventures%20%E2%80%94%20I%27m%20interested%20in%20the%20Kitchen%20Mixer%20Tap%20in%20gunmetal%20(FJ%24135).%20Is%20it%20in%20stock%3F" target="_blank" rel="noopener">Ask about the mixer tap</a>
           </div>
         </div>
       </div>
 
-      <figure class="fixture">
-        <svg viewBox="70 210 235 335" role="img" aria-label="Gunmetal pull-out kitchen mixer tap">
-          <ellipse cx="150" cy="530" rx="66" ry="7" fill="#000" opacity=".45"/>
-          <path d="M150 522V282c0-16 8-24 24-24h56"
-                fill="none" stroke="url(#mGun)" stroke-width="24" stroke-linejoin="round" stroke-linecap="round"/>
-          <rect x="218" y="238" width="52" height="34" rx="6" fill="url(#mGun)"/>
-          <rect x="226" y="246" width="10" height="18" rx="3" fill="#20262E"/>
-          <ellipse cx="246" cy="272" rx="14" ry="4" fill="#232A33"/>
-          <path d="M186 268v46" fill="none" stroke="url(#mGun)" stroke-width="9" stroke-linecap="round"/>
-          <circle cx="186" cy="266" r="8" fill="url(#mGun)"/>
-          <rect x="118" y="506" width="64" height="18" rx="4" fill="url(#mGun)"/>
-          <ellipse cx="150" cy="507" rx="32" ry="6" fill="#9AA6B4" opacity=".45"/>
-          <path d="M150 300v198" stroke="#C6D0DC" stroke-width="1.4" opacity=".26"/>
-        </svg>
+      <figure class="fixture fixture--image">
+        <img src="assets/img/chrome-kitchen-mixer.png" alt="Stainless steel kitchen mixer tap">
         <span class="fixture__pool" aria-hidden="true"></span>
         <span class="fixture__base" aria-hidden="true"></span>
+        <figcaption class="fixture__room">The Café</figcaption>
       </figure>
     </div>
   </section>
 
-  <!-- ── The Water ───────────────────────────────────────────────────── -->
-  <section class="room room--alt" id="filters">
-    <div class="room__light" aria-hidden="true"></div>
-    <div class="room__counter" aria-hidden="true"></div>
-    <div class="shell room__grid">
-      <div class="rise">
-        <p class="room__name">The Water</p>
-        <h2 class="room__title">Filters, and the fittings that match them.</h2>
-        <p class="room__lead">We stock water filters beside the tapware for one reason: the filter, the tap and the connections then come from the same shelf, and they actually fit each other. No second trip to find an adaptor.</p>
-        <div class="plate">
-          <div class="plate__row"><span class="plate__key">Sits with</span><span class="plate__val">Kitchen mixers and pull-down faucets</span></div>
-          <div class="plate__row"><span class="plate__key">Fittings</span><span class="plate__val">Matched to the tap you buy</span></div>
-          <div class="plate__row"><span class="plate__key">Price</span><span class="plate__price">Ask us</span></div>
-          <p class="plate__note">Filter models and pricing move with each shipment, so we quote them live rather than print a number we'd have to correct.</p>
-          <div class="plate__cta">
-            <a class="btn btn--ghost btn--sm" href="https://wa.me/6792421920?text=Hi%20Vision%20Ventures%20%E2%80%94%20what%20water%20filters%20do%20you%20have%20in%20stock%2C%20and%20what%20do%20they%20cost%3F" target="_blank" rel="noopener">Ask what's in stock</a>
-          </div>
-        </div>
+  <!-- ── Water filters: a real line, honestly sized ─────────────────── -->
+  <section class="section" id="filters" style="padding-block:var(--s8)">
+    <div class="shell">
+      <div class="band">
+        <h2 class="band__title">Water filters</h2>
+        <p class="band__body">Stocked beside the tapware so the filter, the tap and the connections come off one shelf and actually fit each other. Models and pricing move with each shipment, so we quote them live.</p>
+        <a class="btn btn--ghost btn--sm" href="https://wa.me/6792421920?text=Hi%20Vision%20Ventures%20%E2%80%94%20what%20water%20filters%20do%20you%20have%20in%20stock%2C%20and%20what%20do%20they%20cost%3F" target="_blank" rel="noopener">Ask what's in stock</a>
       </div>
-
-      <figure class="fixture">
-        <svg viewBox="70 215 235 330" role="img" aria-label="Under-sink water filter housing">
-          <ellipse cx="150" cy="532" rx="70" ry="8" fill="#000" opacity=".45"/>
-          <rect x="106" y="238" width="88" height="42" rx="7" fill="url(#mChrome)"/>
-          <rect x="76" y="250" width="34" height="17" rx="5" fill="url(#mChrome)"/>
-          <rect x="190" y="250" width="34" height="17" rx="5" fill="url(#mChrome)"/>
-          <path d="M116 280h68v212a26 26 0 0 1-26 26h-16a26 26 0 0 1-26-26Z" fill="url(#mGun)"/>
-          <rect x="116" y="330" width="68" height="9" fill="#0C1016" opacity=".45"/>
-          <rect x="116" y="452" width="68" height="9" fill="#0C1016" opacity=".45"/>
-          <path d="M138 300v190M150 300v190M162 300v190" stroke="#C6D0DC" stroke-width="1.3" opacity=".2"/>
-          <circle cx="150" cy="259" r="7" fill="#2A323C"/>
-        </svg>
-        <span class="fixture__pool" aria-hidden="true"></span>
-        <span class="fixture__base" aria-hidden="true"></span>
-      </figure>
-    </div>
-  </section>
-
-  <!-- ── The Workshop: the second aisle, stated plainly ──────────────── -->
-  <section class="room room--cool" id="workshop">
-    <div class="room__light" aria-hidden="true"></div>
-    <div class="room__counter" aria-hidden="true"></div>
-    <div class="shell room__grid">
-      <div class="rise">
-        <p class="room__name">The Workshop</p>
-        <h2 class="room__title">And the aisle nobody expects: Hino Profia air bags.</h2>
-        <p class="room__lead">Vision Ventures Enterprise is a trading house, not only a tapware shop. If you run a Hino Profia, the air suspension bag is the part that decides whether the truck earns this week or sits. So we bring them in, and we print the price before you have to ask for it.</p>
-        <div class="plate">
-          <div class="plate__row"><span class="plate__key">Part</span><span class="plate__val">Hino Profia air suspension bag</span></div>
-          <div class="plate__row"><span class="plate__key">Status</span><span class="plate__val">Announced, not yet landed</span></div>
-          <div class="plate__row"><span class="plate__key">Price</span><span class="plate__price">FJ$950</span></div>
-          <p class="plate__note">Message us and we'll tell you the day the shipment clears, rather than leaving you to check the page.</p>
-          <div class="plate__cta">
-            <a class="btn btn--ghost btn--sm" href="https://wa.me/6792421920?text=Hi%20Vision%20Ventures%20%E2%80%94%20please%20let%20me%20know%20when%20the%20Hino%20Profia%20air%20bag%20(FJ%24950)%20lands." target="_blank" rel="noopener">Tell me when it lands</a>
-          </div>
-        </div>
-      </div>
-
-      <figure class="fixture">
-        <svg viewBox="40 230 300 300" role="img" aria-label="Hino Profia air suspension bag">
-          <ellipse cx="190" cy="518" rx="96" ry="10" fill="#000" opacity=".45"/>
-          <rect x="180" y="238" width="20" height="26" rx="4" fill="url(#mGun)"/>
-          <ellipse cx="190" cy="272" rx="74" ry="16" fill="url(#mGun)"/>
-          <path d="M116 272c0 26 12 30 12 44s-12 18-12 44 12 30 12 44-12 18-12 44c0 18 33 30 74 30s74-12 74-30c0-26-12-30-12-44s12-18 12-44-12-30-12-44 12-18 12-44Z" fill="url(#mRubber)"/>
-          <ellipse cx="190" cy="316" rx="62" ry="9" fill="#0A0C0F" opacity=".5"/>
-          <ellipse cx="190" cy="404" rx="62" ry="9" fill="#0A0C0F" opacity=".5"/>
-          <ellipse cx="190" cy="478" rx="80" ry="18" fill="url(#mGun)"/>
-          <rect x="158" y="486" width="64" height="22" rx="5" fill="url(#mGun)"/>
-          <circle cx="190" cy="478" r="9" fill="#161A20"/>
-        </svg>
-        <span class="fixture__pool" aria-hidden="true"></span>
-        <span class="fixture__base" aria-hidden="true"></span>
-      </figure>
     </div>
   </section>
 
@@ -344,7 +282,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
     <div class="shell">
       <div class="section__head rise">
         <h2 class="section__title">How ordering works</h2>
-        <p class="section__lead">There is no cart here, on purpose. You message, we answer, you collect. It is faster than a checkout, and you get to ask the question you actually have, which is usually "will this fit my sink?"</p>
+        <p class="section__lead">There is no cart here, on purpose. You message, we answer, then arrange collection or delivery. It is faster than a checkout, and you get to ask the question you actually have: will this fit my sink?</p>
       </div>
       <ol class="steps">
         <li class="step rise">
@@ -359,8 +297,8 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
         </li>
         <li class="step rise">
           <span class="step__num">III</span>
-          <h3 class="step__title">Collect in Suva</h3>
-          <p class="step__body">Settle up and pick it up, or ask us about getting it to you, and we'll tell you what's possible from where you are.</p>
+          <h3 class="step__title">Collection or delivery</h3>
+          <p class="step__body">Choose collection in Suva or delivery. We will confirm the best arrangement when we confirm your fixture.</p>
         </li>
       </ol>
     </div>

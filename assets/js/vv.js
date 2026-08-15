@@ -20,22 +20,22 @@
   var toggle = document.querySelector(".navtoggle");
   var nav = document.querySelector(".nav");
   if (toggle && nav) {
+    var setNav = function (open) {
+      nav.dataset.open = open ? "true" : "false";
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    };
+    setNav(false);
+
     toggle.addEventListener("click", function () {
-      var open = nav.dataset.open === "true";
-      nav.dataset.open = open ? "false" : "true";
-      toggle.setAttribute("aria-expanded", open ? "false" : "true");
-      toggle.setAttribute("aria-label", open ? "Open menu" : "Close menu");
+      setNav(nav.dataset.open !== "true");
     });
     nav.addEventListener("click", function (e) {
-      if (e.target.closest("a")) {
-        nav.dataset.open = "false";
-        toggle.setAttribute("aria-expanded", "false");
-      }
+      if (e.target.closest("a")) setNav(false);
     });
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape" && nav.dataset.open === "true") {
-        nav.dataset.open = "false";
-        toggle.setAttribute("aria-expanded", "false");
+        setNav(false);
         toggle.focus();
       }
     });
@@ -79,7 +79,10 @@
   if (!form) return;
 
   var setInvalid = function (field, on) {
-    if (field) field.dataset.invalid = on ? "true" : "false";
+    if (!field) return;
+    field.dataset.invalid = on ? "true" : "false";
+    var control = field.querySelector("input, textarea, select");
+    if (control) control.setAttribute("aria-invalid", on ? "true" : "false");
   };
 
   form.addEventListener("submit", function (e) {

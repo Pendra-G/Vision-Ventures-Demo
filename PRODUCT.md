@@ -9,8 +9,7 @@
 ## What it is
 
 Vision Ventures Enterprise is a Suva, Fiji retailer and importer of premium
-kitchen and bathroom tapware — and, from 2026, heavy-vehicle air suspension
-parts. It started trading in 2025. It has no website. Every order today comes
+kitchen and bathroom tapware. It started trading in 2025. It has no website. Every order today comes
 through a Facebook or Instagram DM, or a phone call to 242 1920.
 
 **The unique mechanism:** they land genuinely well-made fixtures in Fiji at
@@ -28,8 +27,6 @@ the Suva hardware market does not do.
    fittings included, install time, and whether stock is actually on hand.
 3. **Hotels, cafés and restaurants.** The client's own flyer names these. Multi-
    unit orders, care about durability under heavy use and water efficiency.
-4. **Truck fleet operators and mechanics** (from the airbag line). Entirely
-   separate buying visit; they arrive knowing the part number.
 
 ## The scene
 
@@ -50,7 +47,6 @@ Prices are Fijian dollars, taken from the client's own published marketing.
 | Sensor / touchless taps | $185–190 | — |
 | Water filters | [CLIENT TO SUPPLY] | — |
 | Bathroom fixtures | [CLIENT TO SUPPLY] | — |
-| Hino Profia air bag | $950 | Announced "Coming Soon" on Facebook |
 
 The flyer states the mixer tap suits **Homes, Apartments, Offices, Hotels, and
 Cafés & Restaurants**. That is the client's own segmentation and the site uses it.
@@ -102,5 +98,5 @@ no checkout, no payment gateway. Success is a message received.
 
 ## Scope
 
-Three pages: **Home**, **About Us**, **Contact Us**. Fixtures lead; truck parts
-get an honest, well-built section rather than equal billing.
+Three pages: **Home**, **About Us**, **Contact Us**. Tapware, sensor taps and
+water filters lead every visit.
